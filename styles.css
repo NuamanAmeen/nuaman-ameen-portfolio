@@ -404,6 +404,16 @@ button {
   background: rgba(220, 38, 38, 0.1);
 }
 
+.btn-resume {
+  border-color: var(--border-red);
+  color: #fecaca;
+}
+
+.btn-resume-sm {
+  border-color: var(--border-red);
+  color: #fecaca;
+}
+
 /* 1. HERO SECTION */
 .hero-section {
   padding: 3.5rem 0 2.6rem;
