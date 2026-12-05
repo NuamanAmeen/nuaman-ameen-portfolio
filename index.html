@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuaman Ameen — Cardiac Care &amp; Healthcare Management Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Nuaman Ameen, an aspiring cardiac care professional with echocardiography and Cath Lab internship exposure and pursuing an MBA at Lovely Professional University (2026–2028)."
+  />
+
+  <!-- Open Graph / LinkedIn Share Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nuaman Ameen — Cardiac Care &amp; MBA Portfolio" />
+  <meta
+    property="og:description"
+    content="Aspiring cardiac care professional with hands-on echocardiography &amp; Cath Lab internship exposure, pursuing an MBA (2026–2028)."
+  />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#09090b" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Top Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Nuaman Ameen Home">
+        <span class="brand-pulse" aria-hidden="true">
+          <svg viewBox="0 0 36 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M1 11H8L11.5 4L16 17L20.5 2L24.5 13L27.5 11H35"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-name">NUAMAN AMEEN</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Learning</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://www.linkedin.com/in/nuaman-ameen-643258428/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="icon-pill"
+          aria-label="Open Nuaman Ameen LinkedIn profile"
+          title="LinkedIn Profile"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+
+        <button type="button" class="share-pill" id="shareBtn" aria-label="Share portfolio link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+          <span>Share</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Internship Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Course Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="mobile-drawer-shortcuts">
+        <a href="mailto:your.email@example.com" class="btn btn-outline">Email Shortcut</a>
+        <a
+          href="https://www.linkedin.com/in/nuaman-ameen-643258428/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >
+          LinkedIn Profile
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION (Inspired by Canva Cover + Intro Aesthetic) -->
+    <section id="home" class="section hero-section">
+      <!-- Subtle Geometric Background Watermarks -->
+      <div class="bg-arc bg-arc-top-right" aria-hidden="true"></div>
+      <div class="bg-pill-bands" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow-row">
+            <span class="eyebrow-badge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Cardiac Care &amp; Healthcare Management Portfolio
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            Nuaman <span class="text-crimson">Ameen</span>
+          </h1>
+
+          <p class="hero-headline">
+            Aspiring Cardiac Care Professional &bull; MBA Candidate (2026&ndash;2028)
+          </p>
+
+          <p class="hero-intro">
+            Motivated healthcare professional building expertise in cardiac diagnostics and
+            interventional cardiology support. Combining 12 months of supervised internship
+            exposure across echocardiography and Catheterization Laboratory (Cath Lab) settings
+            with graduate management studies and a patient-focused approach.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#experience" class="btn btn-primary">
+              View Experience
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+
+          <!-- Direct Clickable Contact Shortcuts -->
+          <div class="hero-shortcuts" aria-label="Quick contact shortcuts">
+            <a href="mailto:your.email@example.com" class="shortcut-link" title="Update email placeholder in index.html">
+              <span class="shortcut-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </span>
+              <span>your.email@example.com <em class="placeholder-tag">(CV Placeholder)</em></span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/nuaman-ameen-643258428/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="shortcut-link"
+            >
+              <span class="shortcut-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </span>
+              <span>linkedin.com/in/nuaman-ameen-643258428</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Portrait Column with Canva-Reference Red Gradient Accent Squares -->
+        <div class="hero-visual reveal">
+          <div class="portrait-stage">
+            <span class="accent-square accent-square-lg" aria-hidden="true"></span>
+            <span class="accent-square accent-square-sm" aria-hidden="true"></span>
+            <span class="sparkle sparkle-top" aria-hidden="true">&#10022;</span>
+            <span class="sparkle sparkle-bottom" aria-hidden="true">&#10022;</span>
+
+            <div class="portrait-frame">
+              <img
+                src="assets/profile.jpg"
+                alt="Portrait of Nuaman Ameen in formal attire"
+                width="600"
+                height="720"
+              />
+              <div class="portrait-caption">
+                <span class="caption-role">Cardiac Diagnostics &amp; Cath Lab Internships</span>
+                <span class="caption-meta">Calicut, Kerala &bull; LPU MBA</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Compact Highlights Strip -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value">12 Mos</span>
+              <span class="stat-label">Supervised Clinical Exposure</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-value">2</span>
+              <span class="stat-label">Cardiac Centres</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-value">MBA</span>
+              <span class="stat-label">2026&ndash;2028 (Pursuing)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Cardiac ECG Divider -->
+      <div class="ecg-divider" aria-hidden="true">
+        <svg viewBox="0 0 1200 44" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M0 24H430L446 24L456 16L466 32L478 6L490 38L502 18L512 24H688L704 24L714 16L724 32L736 6L748 38L760 18L770 24H1200"
+            stroke="url(#ecgGrad)"
+            stroke-width="1.6"
+          />
+          <defs>
+            <linearGradient id="ecgGrad" x1="0" y1="24" x2="1200" y2="24" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#dc2626" stop-opacity="0" />
+              <stop offset="0.35" stop-color="#dc2626" stop-opacity="0.45" />
+              <stop offset="0.5" stop-color="#ef4444" stop-opacity="0.85" />
+              <stop offset="0.65" stop-color="#dc2626" stop-opacity="0.45" />
+              <stop offset="1" stop-color="#dc2626" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME & VISION (Asymmetric Editorial Split + Concentric Dot Ring Watermark) -->
+    <section id="about" class="section about-section">
+      <div class="concentric-ring" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-lead reveal">
+            <span class="section-tag">01 / Profile &amp; Direction</span>
+            <h2 class="section-title">About Me</h2>
+            <p class="about-statement">
+              Bridging hands-on cardiac care environment familiarity with structured management
+              education.
+            </p>
+            <div class="about-index-pills" aria-label="Portfolio sections summary">
+              <span>Echocardiography Exposure</span>
+              <span>Cath Lab Workflows</span>
+              <span>Healthcare Management</span>
+              <span>Patient-Centered Conduct</span>
+            </div>
+          </div>
+
+          <div class="about-card reveal">
+            <span class="accent-square accent-square-card-sm" aria-hidden="true"></span>
+            <p>
+              I am <strong>Nuaman Ameen</strong>, an aspiring cardiac care professional focused on
+              understanding the clinical, operational, and human dimensions of cardiovascular
+              healthcare. Through two six-month internships in Calicut, Kerala&mdash;first at
+              <strong>Meitra Hospital</strong> across Echocardiography and the Cath Lab, and
+              subsequently at <strong>Metromed International Cardiac Centre</strong> in the Cath
+              Lab&mdash;I gained grounded, supervised exposure to fast-paced cardiac environments
+              and multidisciplinary teamwork.
+            </p>
+            <p>
+              Currently pursuing a <strong>Master of Business Administration (MBA)</strong> at
+              <strong>Lovely Professional University, Punjab (2026&ndash;2028)</strong>, I am
+              strengthening my foundation in leadership, organization, communication, and
+              healthcare team coordination. I approach every learning opportunity with empathy,
+              attention to detail, and a steadfast commitment to patient-centered professionalism.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION (2-Tier Canva Slide 5 Inspired Layout with Divider Rule) -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-tag">02 / Academic Background</span>
+            <h2 class="section-title">Education</h2>
+          </div>
+          <p class="section-subtitle">
+            Academic progression combining healthcare-focused foundational education with
+            postgraduate business and leadership studies.
+          </p>
+        </div>
+
+        <hr class="editorial-rule" />
+
+        <div class="education-grid">
+          <!-- Current MBA -->
+          <article class="edu-card edu-card-featured reveal">
+            <span class="accent-square accent-square-edu" aria-hidden="true"></span>
+            <div class="edu-meta-col">
+              <span class="edu-status">Pursuing</span>
+              <span class="edu-years">2026 &ndash; 2028</span>
+            </div>
+            <div class="edu-detail-col">
+              <h3>Master of Business Administration (MBA)</h3>
+              <p class="edu-institution">Lovely Professional University, Punjab</p>
+              <p class="edu-desc">
+                Developing core capabilities in organizational management, strategic coordination,
+                communication, and leadership to complement practical exposure in cardiac care
+                settings.
+              </p>
+            </div>
+          </article>
+
+          <!-- Earlier Education CV Placeholder (No Invented Details) -->
+          <article class="edu-card edu-card-placeholder reveal">
+            <div class="edu-meta-col">
+              <span class="edu-status edu-status-muted">CV Entry Needed</span>
+              <span class="edu-years">[Year]</span>
+            </div>
+            <div class="edu-detail-col">
+              <h3>[Earlier Qualification &mdash; Exact Title from CV]</h3>
+              <p class="edu-institution">[Institution Name, Location]</p>
+              <p class="edu-desc">
+                Placeholder reserved for your earlier academic qualification exactly as listed in
+                your CV (qualification, institution, location, and completion year).
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERNSHIP EXPERIENCE (Clear Chronological Timeline) -->
+    <section id="experience" class="section experience-section">
+      <div class="bg-arc bg-arc-bottom-left" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-tag">03 / Clinical Exposure</span>
+            <h2 class="section-title">Internship Experience</h2>
+          </div>
+          <p class="section-subtitle">
+            Twelve months of supervised internship learning across echocardiography and
+            Catheterization Laboratory (Cath Lab) settings in Calicut, Kerala.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Role 2 (Most Recent First or Chronological? Let's keep Role 1 -> Role 2 chronological or clear dates — user wrote Role 1 Feb-Aug 2025, Role 2 Sep 2025-Mar 2026) -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-dot"></span>
+            </div>
+
+            <div class="exp-card">
+              <div class="exp-card-top">
+                <div class="exp-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                  </svg>
+                </div>
+                <div class="exp-dates">
+                  <span class="date-pill">February &ndash; August 2025</span>
+                  <span class="duration-text">6-Month Internship</span>
+                </div>
+              </div>
+
+              <h3>Intern &mdash; Echocardiography and Cath Lab</h3>
+              <p class="exp-org">Meitra Hospital, Calicut, Kerala</p>
+
+              <p class="exp-summary">
+                Completed a six-month supervised internship gaining structured exposure to both
+                echocardiography and Catheterization Laboratory (Cath Lab) workflows within a
+                tertiary cardiac care environment.
+              </p>
+
+              <ul class="exp-points">
+                <li>
+                  Observed day-to-day echocardiography and Cath Lab operational workflows under
+                  clinical supervision.
+                </li>
+                <li>
+                  Developed familiarity with cardiac care room readiness, patient-centered conduct,
+                  and multidisciplinary team communication.
+                </li>
+                <li>
+                  Practiced punctuality, attentiveness, and professional adaptability in a
+                  high-precision healthcare setting.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-dot"></span>
+            </div>
+
+            <div class="exp-card">
+              <div class="exp-card-top">
+                <div class="exp-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                  </svg>
+                </div>
+                <div class="exp-dates">
+                  <span class="date-pill">September 2025 &ndash; March 2026</span>
+                  <span class="duration-text">6-Month Internship</span>
+                </div>
+              </div>
+
+              <h3>Intern &mdash; Cath Lab</h3>
+              <p class="exp-org">Metromed International Cardiac Centre, Calicut, Kerala</p>
+
+              <p class="exp-summary">
+                Completed a six-month internship focused on supervised exposure to the Cath Lab
+                environment, supporting team coordination and deepening professional learning in a
+                specialized cardiac centre.
+              </p>
+
+              <ul class="exp-points">
+                <li>
+                  Gained consistent supervised exposure to Cath Lab workflows, scheduling rhythm,
+                  and clinical support standards.
+                </li>
+                <li>
+                  Collaborated respectfully with multidisciplinary cardiac teams, reinforcing
+                  teamwork, organization, and attention to detail.
+                </li>
+                <li>
+                  Maintained a proactive willingness to learn and empathetic, patient-focused
+                  conduct throughout all supervised duties.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SKILLS (Grouped Separately: Clinical Exposure vs. Transferable Skills) -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-tag">04 / Core Competencies</span>
+            <h2 class="section-title">Skills &amp; Exposure</h2>
+          </div>
+          <p class="section-subtitle">
+            Clinical exposure areas are presented distinctly from professional and transferable
+            skills to maintain complete transparency.
+          </p>
+        </div>
+
+        <div class="skills-columns">
+          <!-- Group A: Clinical Exposure Areas -->
+          <div class="skills-panel skills-panel-clinical reveal">
+            <div class="panel-header">
+              <span class="panel-badge">Clinical Environment</span>
+              <h3>Clinical Exposure Areas</h3>
+              <p class="panel-note">
+                Practical familiarity gained through supervised internships (not independent clinical
+                certifications).
+              </p>
+            </div>
+
+            <ul class="clinical-list">
+              <li>
+                <span class="check-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Echocardiography exposure</strong>
+                  <span>Observed diagnostic cardiac imaging workflows and unit coordination</span>
+                </div>
+              </li>
+              <li>
+                <span class="check-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Cath Lab exposure</strong>
+                  <span>Supervised familiarity with Catheterization Laboratory environments</span>
+                </div>
+              </li>
+              <li>
+                <span class="check-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Cardiac care environment</strong>
+                  <span>Understanding of hospital etiquette, safety discipline, and workflow pace</span>
+                </div>
+              </li>
+              <li>
+                <span class="check-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Patient-centered conduct</strong>
+                  <span>Empathetic, calm, and respectful demeanor around patients and families</span>
+                </div>
+              </li>
+              <li>
+                <span class="check-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Healthcare team coordination</strong>
+                  <span>Supporting communication and readiness across multidisciplinary care teams</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Group B: Transferable & Professional Skills -->
+          <div class="skills-panel skills-panel-transferable reveal">
+            <div class="panel-header">
+              <span class="panel-badge panel-badge-dark">Workplace &amp; Management</span>
+              <h3>Professional &amp; Transferable Skills</h3>
+              <p class="panel-note">
+                Core strengths applied across clinical internships and MBA coursework.
+              </p>
+            </div>
+
+            <div class="transferable-grid">
+              <div class="skill-chip">
+                <span class="chip-dot" aria-hidden="true"></span>
+                <span>Problem-solving</span>
+              </div>
+              <div class="skill-chip">
+                <span class="chip-dot" aria-hidden="true"></span>
+                <span>Communication</span>
+              </div>
+              <div class="skill-chip">
+                <span class="chip-dot" aria-hidden="true"></span>
+                <span>Teamwork and collaboration</span>
+              </div>
+              <div class="skill-chip">
+                <span class="chip-dot" aria-hidden="true"></span>
+                <span>Adaptability</span>
+              </div>
+              <div class="skill-chip">
+                <span class="chip-dot" aria-hidden="true"></span>
+                <span>Time management</span>
+              </div>
+              <div class="skill-chip">
+                <span class="chip-dot" aria-hidden="true"></span>
+                <span>Attention to detail</span>
+              </div>
+              <div class="skill-chip">
+                <span class="chip-dot" aria-hidden="true"></span>
+                <span>Willingness to learn</span>
+              </div>
+              <div class="skill-chip">
+                <span class="chip-dot" aria-hidden="true"></span>
+                <span>Professionalism and empathy</span>
+              </div>
+              <div class="skill-chip">
+                <span class="chip-dot" aria-hidden="true"></span>
+                <span>Organization</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. VERIFIED COURSE CERTIFICATES (From User Uploaded PDFs — Management & Digital Fluency) -->
+    <section id="certificates" class="section certificates-section">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-tag">05 / Continuous Learning</span>
+            <h2 class="section-title">Course Completion Certificates</h2>
+          </div>
+          <p class="section-subtitle">
+            Completed management, leadership, and digital fluency courses alongside MBA
+            preparation (professional development certificates, distinct from clinical credentials).
+          </p>
+        </div>
+
+        <div class="cert-controls reveal" role="tablist" aria-label="Filter course certificates">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+            All Courses (13)
+          </button>
+          <button type="button" class="filter-btn" data-filter="linkedin" role="tab" aria-selected="false">
+            LinkedIn Learning (10)
+          </button>
+          <button type="button" class="filter-btn" data-filter="ey" role="tab" aria-selected="false">
+            EY eLearning (3)
+          </button>
+        </div>
+
+        <div class="cert-grid" id="certGrid">
+          <!-- LinkedIn Learning Certificates -->
+          <article class="cert-card" data-provider="linkedin">
+            <div class="cert-top">
+              <span class="cert-provider">LinkedIn Learning</span>
+              <span class="cert-date">Dec 04, 2026</span>
+            </div>
+            <h3>Developing Future Leaders as a Manager</h3>
+            <p class="cert-meta">Duration: 48m &bull; Leadership Development &amp; Mentoring</p>
+          </article>
+
+          <article class="cert-card" data-provider="linkedin">
+            <div class="cert-top">
+              <span class="cert-provider">LinkedIn Learning</span>
+              <span class="cert-date">Dec 03, 2026</span>
+            </div>
+            <h3>Strategic Project Risk Management</h3>
+            <p class="cert-meta">Duration: 1h 42m &bull; Strategic Planning &amp; Project Risk</p>
+          </article>
+
+          <article class="cert-card" data-provider="linkedin">
+            <div class="cert-top">
+              <span class="cert-provider">LinkedIn Learning</span>
+              <span class="cert-date">Dec 03, 2026</span>
+            </div>
+            <h3>Building the Reputation and Skills to Become a First-Time Manager</h3>
+            <p class="cert-meta">Duration: 55m &bull; Management &amp; Leadership</p>
+          </article>
+
+          <article class="cert-card" data-provider="linkedin">
+            <div class="cert-top">
+              <span class="cert-provider">LinkedIn Learning</span>
+              <span class="cert-date">Dec 03, 2026</span>
+            </div>
+            <h3>Overcome Common Management Challenges</h3>
+            <p class="cert-meta">Duration: 1h 6m &bull; Team &amp; Change Management</p>
+          </article>
+
+          <article class="cert-card" data-provider="linkedin">
+            <div class="cert-top">
+              <span class="cert-provider">LinkedIn Learning</span>
+              <span class="cert-date">Dec 02, 2026</span>
+            </div>
+            <h3>Management: Top Tips</h3>
+            <p class="cert-meta">Duration: 2h 4m &bull; Management</p>
+          </article>
+
+          <article class="cert-card" data-provider="linkedin">
+            <div class="cert-top">
+              <span class="cert-provider">LinkedIn Learning</span>
+              <span class="cert-date">Dec 02, 2026</span>
+            </div>
+            <h3>New Manager Foundations</h3>
+            <p class="cert-meta">Duration: 2h 3m &bull; Management &amp; Career Transitioning</p>
+          </article>
+
+          <article class="cert-card" data-provider="linkedin">
+            <div class="cert-top">
+              <span class="cert-provider">LinkedIn Learning</span>
+              <span class="cert-date">Dec 02, 2026</span>
+            </div>
+            <h3>Developing Managers in Organizations</h3>
+            <p class="cert-meta">Duration: 1h 2m &bull; Leadership Development</p>
+          </article>
+
+          <article class="cert-card" data-provider="linkedin">
+            <div class="cert-top">
+              <span class="cert-provider">LinkedIn Learning</span>
+              <span class="cert-date">Dec 02, 2026</span>
+            </div>
+            <h3>Management Essentials</h3>
+            <p class="cert-meta">Duration: 1h 21m &bull; Management</p>
+          </article>
+
+          <article class="cert-card" data-provider="linkedin">
+            <div class="cert-top">
+              <span class="cert-provider">LinkedIn Learning</span>
+              <span class="cert-date">Dec 02, 2026</span>
+            </div>
+            <h3>Management Tips</h3>
+            <p class="cert-meta">Duration: 7h 47m &bull; Management</p>
+          </article>
+
+          <article class="cert-card" data-provider="linkedin">
+            <div class="cert-top">
+              <span class="cert-provider">LinkedIn Learning</span>
+              <span class="cert-date">Nov 30, 2026</span>
+            </div>
+            <h3>Leadership Foundations</h3>
+            <p class="cert-meta">Duration: 1h 56m &bull; Leadership</p>
+          </article>
+
+          <!-- Ernst & Young Associates LLP Certificates -->
+          <article class="cert-card cert-card-ey" data-provider="ey">
+            <div class="cert-top">
+              <span class="cert-provider cert-provider-ey">Ernst &amp; Young (EY)</span>
+              <span class="cert-date">Nov 23, 2026</span>
+            </div>
+            <h3>Design Thinking &amp; UX/UI Fundamentals</h3>
+            <p class="cert-meta">Duration: 2 Hours &bull; Cert No: MI4IQC5CX2VL0</p>
+          </article>
+
+          <article class="cert-card cert-card-ey" data-provider="ey">
+            <div class="cert-top">
+              <span class="cert-provider cert-provider-ey">Ernst &amp; Young (EY)</span>
+              <span class="cert-date">Nov 23, 2026</span>
+            </div>
+            <h3>AI Powered Cybersecurity</h3>
+            <p class="cert-meta">Duration: 2 Hours &bull; Cert No: 6WXPGHEC1DNWM</p>
+          </article>
+
+          <article class="cert-card cert-card-ey" data-provider="ey">
+            <div class="cert-top">
+              <span class="cert-provider cert-provider-ey">Ernst &amp; Young (EY)</span>
+              <span class="cert-date">Nov 19, 2026</span>
+            </div>
+            <h3>AI In Creativity</h3>
+            <p class="cert-meta">Duration: 2 Hours &bull; Cert No: ZQJ8TFCPWSGD7</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT & CLOSING SECTION (Canva Slide 10 Inspired 2-Column Closing) -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <span class="accent-square accent-square-contact-lg" aria-hidden="true"></span>
+          <span class="accent-square accent-square-contact-sm" aria-hidden="true"></span>
+
+          <div class="contact-left">
+            <span class="section-tag">06 / Get In Touch</span>
+            <h2 class="contact-heading">Thank You<br />for Visiting</h2>
+            <p class="contact-text">
+              Open to healthcare administration, cardiac care support opportunities, academic
+              collaborations, and professional networking. Feel free to connect via LinkedIn or
+              email directly.
+            </p>
+          </div>
+
+          <div class="contact-right">
+            <a href="mailto:your.email@example.com" class="contact-shortcut-card">
+              <div class="contact-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-card-text">
+                <span class="contact-label">Email (Click to Compose)</span>
+                <strong class="contact-value">your.email@example.com</strong>
+                <span class="contact-helper">Placeholder &mdash; update with your CV email before publishing</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/nuaman-ameen-643258428/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-shortcut-card contact-shortcut-linkedin"
+            >
+              <div class="contact-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </div>
+              <div class="contact-card-text">
+                <span class="contact-label">LinkedIn Profile (Opens in New Tab)</span>
+                <strong class="contact-value">Nuaman Ameen</strong>
+                <span class="contact-helper">linkedin.com/in/nuaman-ameen-643258428/</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <div class="contact-meta-row">
+              <span>[Phone Placeholder &mdash; Optional from CV]</span>
+              <button type="button" class="copy-link-btn" id="copyPortfolioBtn">
+                Copy Portfolio Link
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear">2026</span> Nuaman Ameen. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#home">Top</a>
+        <a href="mailto:your.email@example.com">Email</a>
+        <a
+          href="https://www.linkedin.com/in/nuaman-ameen-643258428/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification for Share / Copy -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    Link copied to clipboard!
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
