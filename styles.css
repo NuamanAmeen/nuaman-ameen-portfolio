@@ -257,7 +257,7 @@ button {
 /* Shared Section Styling */
 .section {
   position: relative;
-  padding: 5.5rem 0;
+  padding: 4.25rem 0;
   overflow: hidden;
 }
 
@@ -406,13 +406,13 @@ button {
 
 /* 1. HERO SECTION */
 .hero-section {
-  padding: 4.5rem 0 3.2rem;
+  padding: 3.5rem 0 2.6rem;
 }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.12fr 0.88fr;
-  gap: 3.5rem;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2.75rem;
   align-items: center;
 }
 
@@ -523,98 +523,98 @@ button {
   color: var(--text-muted);
 }
 
-/* Portrait Stage */
+/* Portrait Stage (Medium, Balanced Frame) */
 .hero-visual {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1.4rem;
+  gap: 1.15rem;
 }
 
 .portrait-stage {
   position: relative;
-  width: min(100%, 380px);
-  padding: 18px;
+  width: min(100%, 260px);
+  padding: 14px;
 }
 
 .accent-square-lg {
-  width: 132px;
-  height: 132px;
-  bottom: -4px;
-  right: -4px;
+  width: 88px;
+  height: 88px;
+  bottom: -2px;
+  right: -2px;
   z-index: 0;
 }
 
 .accent-square-sm {
-  width: 58px;
-  height: 58px;
-  top: 4px;
-  left: 4px;
+  width: 42px;
+  height: 42px;
+  top: 2px;
+  left: 2px;
   z-index: 2;
 }
 
 .sparkle {
   position: absolute;
   color: rgba(255, 255, 255, 0.85);
-  font-size: 1.15rem;
+  font-size: 1rem;
   line-height: 1;
   pointer-events: none;
   z-index: 3;
 }
 
 .sparkle-top {
-  top: 12px;
-  right: 16px;
+  top: 8px;
+  right: 12px;
 }
 
 .sparkle-bottom {
-  bottom: 24px;
-  left: -6px;
+  bottom: 20px;
+  left: -4px;
   color: var(--red-bright);
 }
 
 .portrait-frame {
   position: relative;
   z-index: 1;
-  border-radius: var(--radius-xl);
+  border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.16);
   background: var(--bg-surface);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.6);
 }
 
 .portrait-frame img {
   width: 100%;
-  aspect-ratio: 4 / 4.7;
+  aspect-ratio: 1 / 1.04;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 12%;
 }
 
 .portrait-caption {
-  padding: 0.9rem 1.15rem;
+  padding: 0.72rem 0.95rem;
   background: linear-gradient(180deg, rgba(18, 18, 22, 0.94), rgba(9, 9, 11, 0.98));
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   display: flex;
   flex-direction: column;
-  gap: 0.15rem;
+  gap: 0.1rem;
 }
 
 .caption-role {
-  font-size: 0.86rem;
+  font-size: 0.8rem;
   font-weight: 700;
 }
 
 .caption-meta {
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   color: var(--text-muted);
 }
 
 .hero-stats {
-  width: min(100%, 380px);
+  width: min(100%, 300px);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.95rem 1.2rem;
+  padding: 0.85rem 1rem;
   border-radius: var(--radius-md);
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -743,11 +743,6 @@ button {
   right: 22px;
 }
 
-.edu-card-placeholder {
-  border-style: dashed;
-  border-color: rgba(255, 255, 255, 0.22);
-}
-
 .edu-meta-col {
   display: flex;
   flex-direction: column;
@@ -767,9 +762,9 @@ button {
   color: #fca5a5;
 }
 
-.edu-status-muted {
-  background: rgba(255, 255, 255, 0.08);
-  color: var(--text-muted);
+.edu-status-completed {
+  background: rgba(255, 255, 255, 0.09);
+  color: var(--text-secondary);
 }
 
 .edu-years {
@@ -1089,24 +1084,26 @@ button {
 
 .cert-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.1rem;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap: 1.05rem;
 }
 
 .cert-card {
-  padding: 1.35rem;
+  padding: 1.3rem;
   border-radius: var(--radius-md);
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
-  transition: border-color var(--transition), transform var(--transition);
+  text-decoration: none;
+  transition: border-color var(--transition), transform var(--transition), background var(--transition);
 }
 
 .cert-card:hover {
-  border-color: var(--border-red);
-  transform: translateY(-2px);
+  border-color: var(--red-bright);
+  background: var(--bg-surface-elevated);
+  transform: translateY(-3px);
 }
 
 .cert-card[hidden] {
@@ -1150,6 +1147,22 @@ button {
   margin-top: auto;
   font-size: 0.78rem;
   color: var(--text-muted);
+}
+
+.cert-view-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.4rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--red-bright);
+}
+
+.cert-card:hover .cert-view-link {
+  color: #fecaca;
 }
 
 /* 7. CONTACT PANEL */
@@ -1384,7 +1397,15 @@ button {
 
 @media (max-width: 640px) {
   .section {
-    padding: 3.8rem 0;
+    padding: 3.1rem 0;
+  }
+
+  .portrait-stage {
+    width: min(100%, 220px);
+  }
+
+  .hero-stats {
+    width: min(100%, 280px);
   }
 
   .icon-pill span {
